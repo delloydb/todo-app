@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <h2>Projects</h2>
+            <ul id="project-list"></ul>
+            <button id="new-project-btn">+ New Project</button>
+        </aside>
+        <main class="main">
+            <header>
+                <h1 id="project-title">Default Project</h1>
+                <button id="new-todo-btn">+ New Todo</button>
+            </header>
+            <div id="todo-list"></div>
+        </main>
+    </div>
+
+    <!-- Modal for adding/editing todos -->
+    <dialog id="todo-modal">
+        <form method="dialog">
+            <h3 id="modal-title">Add Todo</h3>
+            <input type="text" id="todo-title" placeholder="Title" required>
+            <textarea id="todo-description" placeholder="Description"></textarea>
+            <input type="date" id="todo-dueDate">
+            <select id="todo-priority">
+                <option value="low">Low</option>
+                <option value="medium" selected>Medium</option>
+                <option value="high">High</option>
+            </select>
+            <input type="checkbox" id="todo-completed"> <label for="todo-completed">Completed</label>
+            <input type="hidden" id="todo-id">
+            <button type="submit" id="save-todo">Save</button>
+            <button type="button" id="cancel-modal">Cancel</button>
+        </form>
+    </dialog>
+
+    <!-- Modal for new project -->
+    <dialog id="project-modal">
+        <form method="dialog">
+            <h3>New Project</h3>
+            <input type="text" id="project-name" placeholder="Project name" required>
+            <button type="submit" id="save-project">Create</button>
+            <button type="button" id="cancel-project-modal">Cancel</button>
+        </form>
+    </dialog>
+</body>
+</html>
